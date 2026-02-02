@@ -1,0 +1,482 @@
+*{
+          margin: 0;
+          padding: 0%;
+          font-family: 'Roboto',sans-serif;
+          border: none;
+}
+
+.navbar{
+          height: 68px;
+          width: 726x;
+          display: flex;
+          align-items: center;
+          justify-content: space-evenly;
+}
+/* Box-1 */
+
+.nav-logo{
+          height: 40px;
+          width: 160px;
+}
+
+.logo{
+          height: 40px;
+          width: 160px;
+}
+/* Box-2 */
+
+.nav-search{
+          background-color: #F7F7F7;
+          height: 40px;
+          width: 480px;
+          display: flex;
+          border-radius: 8px ;
+}
+
+.search-icon{
+          display: flex;
+          align-items: center;
+          color: rgb(171, 165, 165);
+          width: 40px;
+          justify-content: center;
+          font-size: 20px;
+          
+          
+}
+
+.search-input{
+          display: flex;
+          align-items: center;
+          padding-left: 4px;
+          border: none;
+          background-color: #F7F7F7;
+          width: 480px;
+          font-size: 18px;
+          border-top-right-radius: 8px;
+          border-bottom-right-radius: 8px;
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.search-input:hover{
+          border: 0px solid white;
+}
+/* Box-3*/
+
+.nav-login {
+          display: flex;
+          align-items: center
+}
+
+.profile-icon{
+          display: flex;
+         align-items: center;
+         font-size: 20px;
+         padding-right: 10px;
+          
+}
+
+.login{
+          display: flex;
+          align-items: center;
+          padding-top: 6px;
+}
+
+.login p{
+          height: 24px;
+          width: 42px;
+          font-size: 16px;    
+          
+}
+
+.choose{
+          border: none;
+          text-align: center;
+          margin-bottom: 8px;
+          padding-left: 4px;
+}
+
+/* Box-4 */
+
+.nav-cart{
+          display: flex;
+
+}
+
+.nav-cart i{
+          display: flex;
+         align-items: center;
+         font-size: 20px;
+         padding-right: 10px;
+}
+
+.nav-cart p{
+          
+          padding-bottom: 3px;
+}
+
+/* Box-5 */
+
+.nav-seller{
+          display: flex;
+          align-items: center;
+}
+
+.nav-seller p{
+          padding-left: 8px;
+}
+
+/* Box-6 */
+
+.nav-last{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 38px;
+          width: 40px;
+}
+
+.nav-last i{
+          font-size: 20px;
+}
+
+.nav-last:hover{
+          background-color: #F7F7F7;
+          border-radius: 8px;
+          border: 0.5px solid #d7d6d6;
+}
+
+/* Panel-2 */
+
+/* Box-1 */
+
+.main-system{
+          height: 1905px;
+          width: 100%;
+          background-color: #F7F7F7;
+          padding-top: 10px;
+          
+}
+
+.full-product-container{
+          height: 137px;
+          width: 1233px;
+          background-color: white;
+          display: flex;
+          margin-left: 15px;
+          align-items: center;
+          justify-items: center;
+}
+
+.box-1st-product{
+          height: 115px;
+          width: 100px;
+          padding: 12px 12px 8px 24px;
+          display: flex;
+}
+
+.box-1st-image{
+          height: 105px;
+          width: 106px;
+          justify-items: center;
+}
+
+.box-1st-image img{
+          height: 64px;
+          width: 64px;
+          padding-right: 20px;
+          padding-top: 1px;
+}
+
+.box-1st-msg{
+          padding-top: 7px;
+          
+}
+
+
+
+
+.box-1st-image span{
+          padding-right: 20px;
+          font-size: 15px;
+          font-weight: 400;
+}
+
+/* Panel-03 */
+
+.full_image{
+          margin-top: 18px;
+          height: 230px;
+          width: 1233px;
+          margin-left: 15px;
+          background-color: white;
+}
+
+.main_image img{
+          height: 200px;
+          width: 1233px;
+}
+
+/* Panel-04 */
+
+.panel-mobiles_section{
+          height: 320px;
+          width: 1233px;
+          margin-top: 18px;
+          margin-left: 15px;
+          background-color: white;
+}
+
+.panel-head-msg{
+          height: 62px;
+          width: 1215px;
+          padding-left: 13px;
+          align-content: center;
+}
+
+.panel-head-msg h1{
+          font-size: 22px;
+         
+}
+
+.panel-phones-sec{
+          height: 250px;
+          display: flex;
+}
+
+.mobile-1{
+          height: 240px;
+          width: 200px;
+          text-align: center;
+          padding-top: 10px;
+          padding-left: 7px;
+          padding-right: 7px;
+}
+
+.img-box{
+          height: 172px;
+          width:182px;
+          margin-left: 8px;
+}
+
+.mobile-1 img{
+          padding-top: 20px;
+          height: 149px;
+          width:122px;
+}
+
+.mobile-nameprice{
+          height: 59px;
+          width: 197px;
+          text-align: center;
+          
+}
+
+.mobile-name{
+          padding-top: 6px;
+          color: #1f1f1f;
+          font-size: 14px;
+}
+
+.mobile-price{
+          
+          font-size: 16px;
+          font-weight: 540;
+}
+/* ------------------- */
+
+.panel-5{
+          height: 582px;
+          width: 97%;
+          margin-left: 14px;
+          display: flex;
+
+}
+.panel-6{
+          height: 597px;
+          width: 97%;
+          margin-left: 14px;
+          display: flex;
+
+}
+
+.multiple-boxes{
+          height: 565px;
+          width: 32%;
+          margin-top: 15px;
+          margin-left: 1px;
+          background-color: white;
+          
+}
+
+.box-heading{
+          height: 65px;
+          width: 405px;
+}
+
+.head-name{
+          height: 40px;
+          width: 370px;
+          margin-top: 20px;
+          padding-top: 15px;
+          margin-bottom: 10px;
+          padding-left: 15px;
+          align-content: center;
+}
+
+.head-name h{
+          font-size: 23px;
+          font-weight: 600;    
+}
+
+.product-images{
+          height: 497px;
+          display: flex;
+          margin-bottom: 8px;
+          
+}
+
+.image-left{
+          height: 490px;
+          margin-top: 6px;
+          width: 50%;
+          display: block;
+          margin-left: 10px;
+}
+.image-right{
+          height: 490px;
+          margin-top: 6px;
+          width: 50%;
+          display: block;
+}
+
+.product-box-img{
+          height: 228px;
+          width: 165px;
+          margin-top: 5px;
+          margin-left: 10px;
+          border: 1px solid #eaeaf8; 
+          border-radius: 5px;
+}
+
+.product-box-img img{
+          height: 147px;
+          width: 105px;
+          margin-left: 27px;
+          margin-top: 20px;
+}
+
+.boxmsg{
+          display: block;
+          height: 48px;
+          width: 158px;
+          padding-left: 10px;
+          margin-left: 6px;
+          margin-top: 3px;
+}
+
+.name-desc{
+          height: 24px;
+          width: 178px;
+          font-size: 18px;
+          font-family:  fallback-inter_semi_bold, Arial, sans-serif;
+}
+
+.boxmsg p{
+          margin-top: 2px;
+}
+.namedesc1{
+          height: 24px;
+          width: 138px;       
+          margin-right: 5px;
+          font-size: 1.1rem;
+          color: #108934; 
+          font-weight: 550;
+          font-family: sans-serif;
+}
+
+/* Footer */
+
+.footer{
+  height: 362px;
+  width: 1260px;
+  background-color: #202222;
+  
+}
+
+.foot-mainbox{
+  height: 225px;
+  width: 1145px;
+  margin-left: 56px;
+  padding-top: 30px;
+  display: flex;
+}
+
+.footbox1{
+  height: 235px;
+  width: 143px;
+}
+
+.footbox1space{
+height: 235px;
+width: 12px;
+}
+
+.footbox2{
+  height: 235px;
+  width: 270px;
+}
+
+.boxheading{
+  height: 25px;
+  width: 138px;
+}
+
+.boxheading h{
+  color: #878787;
+  font-size: 14px;
+}
+
+.boxmsges{
+  height: 185px;
+  width: 190px;
+  
+}
+
+.boxmsges p{
+  font-size: 13px;
+  color: #fff;
+  padding-top: 4px;
+  font-weight: 551;
+  font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+}
+
+.boxmsges2{
+  height: 195px;
+  width: 269px;
+}
+
+.boxmsges2 p{
+  font-size: 13px;
+  color: #fff;
+  padding-top: 4px;
+  font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+}
+
+.socialbox{
+  height: 70px;
+  width: 270px;
+}
+
+.socialicons{
+  height: 40px;
+  width: 170px;
+  display: flex;
+  color: white;
+  justify-content: space-evenly;
+}
+
+.socialicons img{
+  height: 35px;
+  color: white;
+  padding-left: 0px; 
+}
